@@ -270,6 +270,6 @@ MonoBehaviour:
   _animator: {fileID: 2830973685252812107}
   _fireHitbox: {fileID: 332855208511476529}
   _startDelay: 0
-  _idleTime: 1.2
+  _idleTime: 1
   _warnTime: 0.6
   _activeTime: 3

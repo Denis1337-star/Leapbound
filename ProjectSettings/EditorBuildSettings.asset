@@ -44,6 +44,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level_12.unity
     guid: dcb5a46d5fafc8b4796a8ccde3d93f66
+  - enabled: 1
+    path: Assets/Scenes/Level_13.unity
+    guid: 2af13092fdb3de74dabe12faf7f537fb
+  - enabled: 1
+    path: Assets/Scenes/Level_14.unity
+    guid: e76104a5f16054340a1c0e6d5aa22908
   m_configObjects:
     com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: f3ac437f904f53a4e9ae32732ca0ab78, type: 2}
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 70c88aa1cbdd8244ba7e3edd3ee872e3, type: 2}
