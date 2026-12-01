@@ -2142,7 +2142,7 @@ Transform:
   m_GameObject: {fileID: 452225379}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.4592047, y: 2.113056, z: -10}
+  m_LocalPosition: {x: 3.4538846, y: 2.113056, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11065,10 +11065,10 @@ MonoBehaviour:
   Composition:
     ScreenPosition: {x: 0, y: 0}
     DeadZone:
-      Enabled: 1
+      Enabled: 0
       Size: {x: 0, y: 0}
     HardLimits:
-      Enabled: 1
+      Enabled: 0
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
@@ -23892,7 +23892,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 0
-      m_TileSpriteIndex: 8
+      m_TileSpriteIndex: 0
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -24036,7 +24036,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 2395ee6ed10dff9439360755fac2bfe3, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 0
+    m_RefCount: 1
     m_Data: {fileID: 21300000, guid: f3780fc01538cca4da0e9b0459023e48, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
@@ -24060,7 +24060,7 @@ Tilemap:
     m_RefCount: 2
     m_Data: {fileID: 21300000, guid: 9aa78d136023a6549bdada0092557b63, type: 3}
   - serializedVersion: 2
-    m_RefCount: 20
+    m_RefCount: 19
     m_Data: {fileID: 21300000, guid: 210fb2bd5173a2c41b36392bdfbe2193, type: 3}
   - serializedVersion: 2
     m_RefCount: 9

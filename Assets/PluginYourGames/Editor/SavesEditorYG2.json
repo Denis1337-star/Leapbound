@@ -1,6 +1,6 @@
 {
-    "idSave": 58,
-    "lastUnlockedLevelBuildIndex": 12,
+    "idSave": 62,
+    "lastUnlockedLevelBuildIndex": 13,
     "starsByLevelBuildIndex": [
         0,
         3,
@@ -14,7 +14,7 @@
         3,
         3,
         3,
-        0,
+        3,
         0,
         0,
         0
@@ -32,7 +32,7 @@
         false,
         true,
         false,
-        false,
+        true,
         false,
         false,
         false
@@ -50,15 +50,15 @@
         92.73015594482422,
         54.36086654663086,
         62.33212661743164,
-        0.0,
+        66.67001342773438,
         0.0,
         0.0,
         0.0
     ],
-    "winCount": 24,
+    "winCount": 26,
     "reviewPromptShown": true,
     "reviewCompleted": false,
     "rogueUnlocked": true,
     "rogueTrialReady": false,
-    "selectedHeroId": 1
+    "selectedHeroId": 0
 }

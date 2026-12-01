@@ -1310,7 +1310,7 @@ Transform:
   m_GameObject: {fileID: 452225379}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.459209, y: 2.113058, z: -10}
+  m_LocalPosition: {x: 3.4538822, y: 2.113058, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8947,6 +8947,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 667
     m_Data: {fileID: 11400000, guid: ba8837579e786fb4f825ce8b903b90e7, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: f44d131207278b443bc1f37d2b5d8132, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 234
@@ -8966,6 +8969,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 35
     m_Data: {fileID: 21300000, guid: 06efe76a6c0a80c44b6c38c19e296a63, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 21300000, guid: f66a4a58d3f3b8347a24fcdd86f3b4b7, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 667
@@ -8994,7 +9000,7 @@ Tilemap:
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Origin: {x: -4, y: -8, z: 0}
-  m_Size: {x: 21, y: 199, z: 1}
+  m_Size: {x: 21, y: 206, z: 1}
   m_TileAnchor: {x: 0, y: 1, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -9590,10 +9596,10 @@ MonoBehaviour:
   Composition:
     ScreenPosition: {x: 0, y: 0}
     DeadZone:
-      Enabled: 1
+      Enabled: 0
       Size: {x: 0, y: 0}
     HardLimits:
-      Enabled: 1
+      Enabled: 0
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1

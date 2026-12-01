@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4af551507fc9026458de77ab6fd94ccc, type: 3}
   m_Name: CameraFeelConfig
   m_EditorClassIdentifier: Assembly-CSharp::CameraFeelConfig
-  IdleScreenX: 0
-  WalkScreenX: -0.16
-  RunScreenX: -0.28
-  ScreenLerpSpeed: 2
+  IdleScreenX: -0.1
+  WalkScreenX: -0.2
+  RunScreenX: -0.32
+  ScreenLerpSpeed: 1
   FacingDeadZone: 0.4
