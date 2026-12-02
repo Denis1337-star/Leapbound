@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 85703ee0d52ea0d479ea35a4259a0b41
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268659
+  packageName: Hyper casual mobile GUI
+  packageVersion: 
+  assetPath: Assets/Art/UI/additional controls.png
+  uploadId: 0
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -295,10 +302,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 268659
-  packageName: Hyper casual mobile GUI
-  packageVersion: 
-  assetPath: Assets/Art/UI/additional controls.png
-  uploadId: 0
